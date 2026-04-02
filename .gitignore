@@ -28,6 +28,9 @@ Thumbs.db
 .env.local
 *.pem
 
+# Social posts (local only)
+SOCIAL-POSTS.md
+
 # Claude Code local artifacts
 .claude/settings.local.json
 .claude/sessions/
