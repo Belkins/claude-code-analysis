@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+archive/
+.omx/
+.clawd-agents/
+
+# Rust build artifacts
+rust/target/
+**/*.rs.bk
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment / secrets
+.env
+.env.local
+*.pem
+
+# Claude Code local artifacts
+.claude/settings.local.json
+.claude/sessions/
