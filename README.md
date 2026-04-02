@@ -237,19 +237,32 @@ Key workflow patterns used during the port:
 
 *Split-pane review and verification flow during the final README wording pass.*
 
-## Community
+## About the Author
+
+This analysis and rewrite is maintained by **Vladyslav Podoliako** — entrepreneur, AI builder, and founder of multiple tech companies.
 
 <p align="center">
-  <a href="https://instruct.kr/"><img src="assets/instructkr.png" alt="instructkr" width="400" /></a>
+  <a href="https://vladyslavpodoliako.com/"><img src="https://img.shields.io/badge/Website-vladyslavpodoliako.com-000?style=for-the-badge&logo=safari&logoColor=white" alt="Website" /></a>
+  <a href="https://www.vladsnewsletter.com/"><img src="https://img.shields.io/badge/Newsletter-Vlad's%20Newsletter-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Newsletter" /></a>
+  <a href="https://t.me/belkinsmain"><img src="https://img.shields.io/badge/Telegram-@belkinsmain-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
 </p>
 
-Join the [**instructkr Discord**](https://instruct.kr/) — the best Korean language model community. Come chat about LLMs, harness engineering, agent workflows, and everything in between.
+### Products & Companies
 
-[![Discord](https://img.shields.io/badge/Join%20Discord-instruct.kr-5865F2?logo=discord&style=for-the-badge)](https://instruct.kr/)
+| Product | What It Does |
+|:--------|:-------------|
+| [**Belkins.io**](https://belkins.io/) | B2B lead generation & appointment setting agency |
+| [**Folderly**](https://folderly.com/) | Email deliverability platform — land in inbox, not spam |
+| [**Meetrick.ai**](https://meetrick.ai/) | AI-powered meeting intelligence |
+| [**LinguaLive.ai**](https://lingualive.ai/) | AI conversation partner for language practice |
 
-## Star History
+### Stay Connected
 
-See the chart at the top of this README.
+- **Personal site:** [vladyslavpodoliako.com](https://vladyslavpodoliako.com/)
+- **Newsletter:** [vladsnewsletter.com](https://www.vladsnewsletter.com/) — weekly insights on AI, entrepreneurship, and building products
+- **Telegram:** [@belkinsmain](https://t.me/belkinsmain) — join the discussion group for AI builders and harness engineering enthusiasts
+
+---
 
 ## Ownership / Affiliation Disclaimer
 

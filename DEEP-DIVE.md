@@ -1051,6 +1051,27 @@ This repository contains a **Rust-first partial port** of a leaked TypeScript ag
 
 ---
 
+## About the Author
+
+This deep dive was written by **Vladyslav Podoliako** — serial entrepreneur, AI builder, and someone who reads codebases the way some people read mystery novels.
+
+**More from Vlad:**
+
+- **Newsletter:** [vladsnewsletter.com](https://www.vladsnewsletter.com/) — weekly insights on AI, product building, and the business of technology
+- **Website:** [vladyslavpodoliako.com](https://vladyslavpodoliako.com/)
+- **Telegram:** [@belkinsmain](https://t.me/belkinsmain) — join the conversation with AI builders and enthusiasts
+
+**Products by Vlad:**
+
+| | |
+|:--|:--|
+| [**Belkins.io**](https://belkins.io/) | B2B lead generation & appointment setting |
+| [**Folderly**](https://folderly.com/) | Email deliverability — inbox, not spam |
+| [**Meetrick.ai**](https://meetrick.ai/) | AI-powered meeting intelligence |
+| [**LinguaLive.ai**](https://lingualive.ai/) | AI conversation partner for languages |
+
+---
+
 *Last updated: April 2, 2026*
 *Analysis performed against the `claw-code-main` repository by tracing actual source lines.*
 
